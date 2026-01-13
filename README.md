@@ -5,6 +5,8 @@ An experiment to display very far shadow in large scene in Godot
 
 [Demo Video](https://youtu.be/DnidyKy0Snc)
 
+<img src="Documentation/Images/screenshot0.jpg" width=100% height=100% />
+
 ## Description
 
 An experiment on Godot, using two subviewport displaying two scenes with two cameras.
