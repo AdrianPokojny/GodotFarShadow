@@ -29,3 +29,6 @@ mono_crash.*.json
 
 # Ignore addon plugins
 3d/sprite3d/addons
+
+# Visual Studio cache directory
+.vs/

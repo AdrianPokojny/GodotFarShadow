@@ -1,0 +1,369 @@
+[gd_scene load_steps=3 format=3 uid="uid://ddrlutaofjufw"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_g72tb"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_dbcxy"]
+subdivide_width = 100
+subdivide_height = 100
+subdivide_depth = 100
+
+[node name="LevelExample" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1000, 0, 0, 0, 1, 0, 0, 0, 1000, 0, -10, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D19" type="MeshInstance3D" parent="."]
+transform = Transform3D(10000, 0, 0, 0, 1, 0, 0, 0, 10000, 0, -10, -5500)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="."]
+transform = Transform3D(10000, 0, 0, 0, 10000, 0, 0, 0, 100, 5500, 0, 200)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="."]
+transform = Transform3D(10000, 0, 0, 0, 10000, 0, 0, 0, 100, 5500, 0, -200)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="."]
+transform = Transform3D(2000, 0, 0, 0, 1000, 0, 0, 0, 100, -1500, 0, -200)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D20" type="MeshInstance3D" parent="."]
+transform = Transform3D(2000, 0, 0, 0, 1000, 0, 0, 0, 100, -1500, 0, 200)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="."]
+transform = Transform3D(2000, 0, 0, 0, 100, 0, 0, 0, 500, -1500, 550, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="."]
+transform = Transform3D(2000, 0, 0, 0, 100, 0, 0, 0, 500, -1500, -550, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="."]
+transform = Transform3D(100, 0, 0, 0, 600, 0, 0, 0, 500, -458, -300, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="."]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 110, -408, -6, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="."]
+transform = Transform3D(20, 0, 0, 0, 10, 0, 0, 0, 120, -408, -7, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="."]
+transform = Transform3D(30, 0, 0, 0, 10, 0, 0, 0, 130, -408, -8, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="."]
+transform = Transform3D(40, 0, 0, 0, 10, 0, 0, 0, 140, -408, -9, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D14" type="MeshInstance3D" parent="."]
+transform = Transform3D(50, 0, 0, 0, 10, 0, 0, 0, 140, -408, -10, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D15" type="MeshInstance3D" parent="."]
+transform = Transform3D(60, 0, 0, 0, 10, 0, 0, 0, 140, -408, -11, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D16" type="MeshInstance3D" parent="."]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 140, -408, -12, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D17" type="MeshInstance3D" parent="."]
+transform = Transform3D(80, 0, 0, 0, 10, 0, 0, 0, 140, -408, -13, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D18" type="MeshInstance3D" parent="."]
+transform = Transform3D(90, 0, 0, 0, 10, 0, 0, 0, 140, -408, -14, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="Pillars" type="Node3D" parent="."]
+
+[node name="MeshInstance3D20" type="MeshInstance3D" parent="Pillars"]
+transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 114, -10, -1399)
+mesh = SubResource("BoxMesh_g72tb")
+skeleton = NodePath("../..")
+
+[node name="MeshInstance3D25" type="MeshInstance3D" parent="Pillars"]
+transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 114, -10, -1717)
+mesh = SubResource("BoxMesh_g72tb")
+skeleton = NodePath("../..")
+
+[node name="MeshInstance3D26" type="MeshInstance3D" parent="Pillars"]
+transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 114, -10, -2093)
+mesh = SubResource("BoxMesh_g72tb")
+skeleton = NodePath("../..")
+
+[node name="MeshInstance3D27" type="MeshInstance3D" parent="Pillars"]
+transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 114, -10, -2372)
+mesh = SubResource("BoxMesh_g72tb")
+skeleton = NodePath("../..")
+
+[node name="MeshInstance3D28" type="MeshInstance3D" parent="Pillars"]
+transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 114, -10, -2876)
+mesh = SubResource("BoxMesh_g72tb")
+skeleton = NodePath("../..")
+
+[node name="MeshInstance3D29" type="MeshInstance3D" parent="Pillars"]
+transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 114, -10, -3284)
+mesh = SubResource("BoxMesh_g72tb")
+skeleton = NodePath("../..")
+
+[node name="MeshInstance3D30" type="MeshInstance3D" parent="Pillars"]
+transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 114, -10, -3756)
+mesh = SubResource("BoxMesh_g72tb")
+skeleton = NodePath("../..")
+
+[node name="MeshInstance3D31" type="MeshInstance3D" parent="Pillars"]
+transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 114, -10, -4210)
+mesh = SubResource("BoxMesh_g72tb")
+skeleton = NodePath("../..")
+
+[node name="MeshInstance3D21" type="MeshInstance3D" parent="Pillars"]
+transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 114, -10, -1202)
+mesh = SubResource("BoxMesh_g72tb")
+skeleton = NodePath("../..")
+
+[node name="MeshInstance3D22" type="MeshInstance3D" parent="Pillars"]
+transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 114, -10, -923)
+mesh = SubResource("BoxMesh_g72tb")
+skeleton = NodePath("../..")
+
+[node name="MeshInstance3D23" type="MeshInstance3D" parent="Pillars"]
+transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 114, -10, -577)
+mesh = SubResource("BoxMesh_g72tb")
+skeleton = NodePath("../..")
+
+[node name="MeshInstance3D24" type="MeshInstance3D" parent="Pillars"]
+transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 114, -10, -319)
+mesh = SubResource("BoxMesh_g72tb")
+skeleton = NodePath("../..")
+
+[node name="MeshInstance3D33" type="MeshInstance3D" parent="Pillars"]
+transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, -813, -10, -2208)
+mesh = SubResource("BoxMesh_g72tb")
+skeleton = NodePath("../..")
+
+[node name="MeshInstance3D32" type="MeshInstance3D" parent="Pillars"]
+transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, -816, -10, -1398)
+mesh = SubResource("BoxMesh_dbcxy")
+skeleton = NodePath("../..")
+
+[node name="Gates" type="Node3D" parent="."]
+
+[node name="Gate1" type="Node3D" parent="Gates"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -110)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Gates/Gate1"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, 20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Gates/Gate1"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, -20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Gates/Gate1"]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 10, 0, 35, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="Gate2" type="Node3D" parent="Gates"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -196)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Gates/Gate2"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, 20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Gates/Gate2"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, -20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Gates/Gate2"]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 10, 0, 35, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="Gate3" type="Node3D" parent="Gates"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -285)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Gates/Gate3"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, 20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Gates/Gate3"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, -20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Gates/Gate3"]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 10, 0, 35, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="Gate4" type="Node3D" parent="Gates"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -378)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Gates/Gate4"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, 20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Gates/Gate4"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, -20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Gates/Gate4"]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 10, 0, 35, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="Gate5" type="Node3D" parent="Gates"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -507)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Gates/Gate5"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, 20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Gates/Gate5"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, -20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Gates/Gate5"]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 10, 0, 35, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="Gate6" type="Node3D" parent="Gates"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -690)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Gates/Gate6"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, 20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Gates/Gate6"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, -20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Gates/Gate6"]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 10, 0, 35, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="Gate7" type="Node3D" parent="Gates"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -886)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Gates/Gate7"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, 20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Gates/Gate7"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, -20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Gates/Gate7"]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 10, 0, 35, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="Gate8" type="Node3D" parent="Gates"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1328)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Gates/Gate8"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, 20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Gates/Gate8"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, -20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Gates/Gate8"]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 10, 0, 35, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="Gate9" type="Node3D" parent="Gates"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1640)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Gates/Gate9"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, 20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Gates/Gate9"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, -20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Gates/Gate9"]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 10, 0, 35, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="Gate10" type="Node3D" parent="Gates"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2073)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Gates/Gate10"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, 20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Gates/Gate10"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, -20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Gates/Gate10"]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 10, 0, 35, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="Gate11" type="Node3D" parent="Gates"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2489)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Gates/Gate11"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, 20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Gates/Gate11"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, -20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Gates/Gate11"]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 10, 0, 35, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="Gate12" type="Node3D" parent="Gates"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3059)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Gates/Gate12"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, 20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Gates/Gate12"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, -20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Gates/Gate12"]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 10, 0, 35, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="Gate13" type="Node3D" parent="Gates"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3682)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Gates/Gate13"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, 20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Gates/Gate13"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, -20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Gates/Gate13"]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 10, 0, 35, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="Gate14" type="Node3D" parent="Gates"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4346)
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Gates/Gate14"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, 20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Gates/Gate14"]
+transform = Transform3D(10, 0, 0, 0, 60, 0, 0, 0, 10, -20, 0, 0)
+mesh = SubResource("BoxMesh_g72tb")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Gates/Gate14"]
+transform = Transform3D(70, 0, 0, 0, 10, 0, 0, 0, 10, 0, 35, 0)
+mesh = SubResource("BoxMesh_g72tb")

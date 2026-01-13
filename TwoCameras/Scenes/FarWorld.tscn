@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://cu3gehon53hpa"]
+
+[ext_resource type="PackedScene" uid="uid://ddrlutaofjufw" path="res://TwoCameras/Scenes/LevelExample.tscn" id="1_r8rna"]
+[ext_resource type="Environment" uid="uid://cq852eaj17s7g" path="res://TwoCameras/Scenes/FarEnvironment.tres" id="2_qymj6"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_r8rna"]
+
+[node name="FarWorld" type="Node3D"]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+fov = 85.0
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("2_qymj6")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.76604444, 0.41317588, -0.49240384, 0, 0.76604444, 0.6427876, 0.6427876, -0.49240384, 0.58682406, 0, 0, 0)
+shadow_enabled = true
+
+[node name="LevelExample" parent="." instance=ExtResource("1_r8rna")]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
+mesh = SubResource("BoxMesh_r8rna")

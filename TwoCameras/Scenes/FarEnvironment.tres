@@ -1,0 +1,10 @@
+[gd_resource type="Environment" load_steps=3 format=3 uid="uid://cq852eaj17s7g"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_p547u"]
+
+[sub_resource type="Sky" id="Sky_u1puy"]
+sky_material = SubResource("ProceduralSkyMaterial_p547u")
+
+[resource]
+background_mode = 2
+sky = SubResource("Sky_u1puy")
