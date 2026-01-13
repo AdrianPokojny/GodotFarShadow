@@ -1,0 +1,79 @@
+[gd_scene load_steps=2 format=3 uid="uid://cwm2edyuh2gay"]
+
+[ext_resource type="PackedScene" uid="uid://c5lmttyx3bm3i" path="res://TwoCameras/Scenes/Objects/Bridge.tscn" id="1_cg0g6"]
+
+[node name="MutliBridge" type="Node3D"]
+
+[node name="Bridge1" parent="." instance=ExtResource("1_cg0g6")]
+
+[node name="Bridge2" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10)
+
+[node name="Bridge3" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 20)
+
+[node name="Bridge4" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 30)
+
+[node name="Bridge5" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 40)
+
+[node name="Bridge6" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 50)
+
+[node name="Bridge7" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 60)
+
+[node name="Bridge8" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 70)
+
+[node name="Bridge9" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 80)
+
+[node name="Bridge10" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 90)
+
+[node name="Bridge11" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 100)
+
+[node name="Bridge12" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 110)
+
+[node name="Bridge13" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 120)
+
+[node name="Bridge14" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 130)
+
+[node name="Bridge15" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 140)
+
+[node name="Bridge16" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 150)
+
+[node name="Bridge17" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 160)
+
+[node name="Bridge18" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 170)
+
+[node name="Bridge19" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 180)
+
+[node name="Bridge20" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 190)
+
+[node name="Bridge21" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 200)
+
+[node name="Bridge22" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 210)
+
+[node name="Bridge23" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 220)
+
+[node name="Bridge24" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 230)
+
+[node name="Bridge25" parent="." instance=ExtResource("1_cg0g6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 240)

@@ -1,0 +1,35 @@
+[gd_scene load_steps=3 format=3 uid="uid://c5lmttyx3bm3i"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_jdwlx"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_fmadr"]
+
+[node name="Bridge" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(9, 0, 0, 0, 1, 0, 0, 0, 10, 0, 0, 0)
+mesh = SubResource("BoxMesh_jdwlx")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 10, -4, 1, 0)
+mesh = SubResource("BoxMesh_jdwlx")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="."]
+transform = Transform3D(2, 0, 0, 0, 4, 0, 0, 0, 2, -4, 1, 0)
+mesh = SubResource("BoxMesh_jdwlx")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="."]
+transform = Transform3D(2, 0, 0, 0, 4, 0, 0, 0, 2, 4, 1, 0)
+mesh = SubResource("BoxMesh_jdwlx")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 10, 4, 1, 0)
+mesh = SubResource("BoxMesh_jdwlx")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="."]
+transform = Transform3D(1.5, 0, 0, 0, 4, 0, 0, 0, 1.5, 4, 6, 0)
+mesh = SubResource("CylinderMesh_fmadr")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="."]
+transform = Transform3D(1.5, 0, 0, 0, 4, 0, 0, 0, 1.5, -4, 6, 0)
+mesh = SubResource("CylinderMesh_fmadr")

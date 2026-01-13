@@ -1,9 +1,10 @@
-[gd_scene load_steps=6 format=3 uid="uid://doqw7pwfyn2c6"]
+[gd_scene load_steps=7 format=3 uid="uid://doqw7pwfyn2c6"]
 
 [ext_resource type="Script" uid="uid://dlc4tknryilre" path="res://FpsCounter.cs" id="1_1e3do"]
 [ext_resource type="Environment" uid="uid://beb4y25uynaes" path="res://TwoCameras/Scenes/NearEnvironment.tres" id="2_bwhdc"]
 [ext_resource type="PackedScene" uid="uid://ddrlutaofjufw" path="res://TwoCameras/Scenes/LevelExample.tscn" id="3_u2t56"]
 [ext_resource type="Script" uid="uid://bdhqpjf1rlj13" path="res://CamController.cs" id="4_bwhdc"]
+[ext_resource type="Script" uid="uid://dd2cot8um32y0" path="res://TwoCameras/Scripts/ObjSync.cs" id="5_u2t56"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_bwhdc"]
 
@@ -30,6 +31,18 @@ transform = Transform3D(0.76604444, 0.41317588, -0.49240384, 0, 0.76604444, 0.64
 shadow_enabled = true
 directional_shadow_fade_start = 1.0
 directional_shadow_max_distance = 110.0
+script = ExtResource("5_u2t56")
+rotationAxis = Vector3(0, 1, 0)
+rotationAngle = 0.001
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -838.0851, 243.94891, 0)
+light_color = Color(1, 0.16470589, 1, 1)
+light_energy = 100.0
+shadow_enabled = true
+omni_range = 1000.0
+script = ExtResource("5_u2t56")
+moveVector = Vector3(-1, 0, 0)
 
 [node name="LevelExample" parent="." instance=ExtResource("3_u2t56")]
 

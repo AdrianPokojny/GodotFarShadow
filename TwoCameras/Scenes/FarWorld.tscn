@@ -1,7 +1,8 @@
-[gd_scene load_steps=4 format=3 uid="uid://cu3gehon53hpa"]
+[gd_scene load_steps=5 format=3 uid="uid://cu3gehon53hpa"]
 
 [ext_resource type="PackedScene" uid="uid://ddrlutaofjufw" path="res://TwoCameras/Scenes/LevelExample.tscn" id="1_r8rna"]
 [ext_resource type="Environment" uid="uid://cq852eaj17s7g" path="res://TwoCameras/Scenes/FarEnvironment.tres" id="2_qymj6"]
+[ext_resource type="Script" uid="uid://dd2cot8um32y0" path="res://TwoCameras/Scripts/ObjSync.cs" id="3_qymj6"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_r8rna"]
 
@@ -16,6 +17,18 @@ environment = ExtResource("2_qymj6")
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.76604444, 0.41317588, -0.49240384, 0, 0.76604444, 0.6427876, 0.6427876, -0.49240384, 0.58682406, 0, 0, 0)
 shadow_enabled = true
+script = ExtResource("3_qymj6")
+rotationAxis = Vector3(0, 1, 0)
+rotationAngle = 0.001
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.381, 2.439, 0)
+light_color = Color(1, 0.16470589, 1, 1)
+shadow_enabled = true
+omni_range = 10.0
+script = ExtResource("3_qymj6")
+moveVector = Vector3(-1, 0, 0)
+moveMultiplier = 0.01
 
 [node name="LevelExample" parent="." instance=ExtResource("1_r8rna")]
 transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0, 0, 0)
