@@ -8,7 +8,6 @@ sky_material = SubResource("ProceduralSkyMaterial_p547u")
 [resource]
 background_mode = 2
 sky = SubResource("Sky_u1puy")
-ambient_light_source = 1
 tonemap_mode = 3
 tonemap_white = 1.5
 sdfgi_read_sky_light = false

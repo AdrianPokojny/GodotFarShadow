@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://ddrlutaofjufw"]
+[gd_scene load_steps=7 format=3 uid="uid://ddrlutaofjufw"]
 
 [ext_resource type="PackedScene" uid="uid://duc0nybkjvkm5" path="res://TwoCameras/Scenes/Objects/Gate.tscn" id="1_dbcxy"]
 [ext_resource type="PackedScene" uid="uid://cwm2edyuh2gay" path="res://TwoCameras/Scenes/Objects/MutliBridge.tscn" id="2_cd35n"]
@@ -14,6 +14,11 @@ subdivide_depth = 50
 subdivide_width = 100
 subdivide_height = 100
 subdivide_depth = 100
+
+[sub_resource type="BoxMesh" id="BoxMesh_hud6k"]
+subdivide_width = 20
+subdivide_height = 20
+subdivide_depth = 20
 
 [node name="LevelExample" type="Node3D"]
 
@@ -317,122 +322,122 @@ skeleton = NodePath("../..")
 
 [node name="Pillar1" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -300)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar2" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -700)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar3" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -1100)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar4" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -1500)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar5" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -1900)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar6" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -2300)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar7" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -2700)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar9" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -3500)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar10" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -3900)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar11" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -4300)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar12" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -4700)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar13" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -5100)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar14" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -5500)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar15" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -5900)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar16" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -6300)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar17" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -6700)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar18" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -7100)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar19" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -7500)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar20" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -7900)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar21" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -8300)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar22" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -8700)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar23" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -9100)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar24" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -9500)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Pillar8" type="MeshInstance3D" parent="Pillars"]
 transform = Transform3D(100, 0, 0, 0, 1000, 0, 0, 0, 100, 200, -10, -3100)
-mesh = SubResource("BoxMesh_g72tb")
+mesh = SubResource("BoxMesh_hud6k")
 skeleton = NodePath("../..")
 
 [node name="Gates" type="Node3D" parent="."]
